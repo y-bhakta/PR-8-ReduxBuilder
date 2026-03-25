@@ -1,0 +1,62 @@
+{
+  "user": [
+    {
+      "id": "EoAriS-FMO9STvw9Pzn1r",
+      "fname": "Yash",
+      "lname": "Bhakta",
+      "email": "yash@gmail.com",
+      "password": "123",
+      "department": "IT Consulting",
+      "salary": "75000",
+      "role": "Admin"
+    },
+    {
+      "id": "wI4nXp5t1t3o6xyth06ax",
+      "fname": "Hannah",
+      "lname": "Calderon",
+      "email": "watisawu@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "department": "Kennedy Griffithhhhh",
+      "salary": "Commodo recusandae ",
+      "role": "Employee"
+    },
+    {
+      "id": "XADxd5drd2U41L5kn6CIf",
+      "fname": "Petra",
+      "lname": "Bradforddddd",
+      "email": "cajyreqib@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "department": "Marshall Conway",
+      "salary": "Voluptatum minim ali",
+      "role": "Employee"
+    },
+    {
+      "id": "l6mSNpkeznXRrTHihew65",
+      "fname": "Geoffrey",
+      "lname": "Buck",
+      "email": "tezov@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "department": "Shellie Langley",
+      "salary": "Enim laboris commodi",
+      "role": "Employee"
+    },
+    {
+      "id": "BqFa3FsVXa1qJsDDU95Ox",
+      "fname": "Anashali",
+      "lname": "Saiyed",
+      "email": "anash@gmail.com",
+      "password": "123",
+      "department": "Xantha Stanley",
+      "salary": "50000",
+      "role": "Employee"
+    }
+  ],
+  "task": [
+    {
+      "id": "1789",
+      "name": "Write a book on yourself",
+      "employeeId": "BqFa3FsVXa1qJsDDU95Ox"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
